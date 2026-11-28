@@ -23,32 +23,17 @@
     <link href="css/montserrat.css" rel="stylesheet" type="text/css">
     <link href="css/lato.css" rel="stylesheet" type="text/css">
 
-    <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
-    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
-    <!--[if lt IE 9]>
-    <script src="js/html5shiv.js"></script>
-    <script src="js/respond.min.js"></script>
-    <![endif]-->
-
 </head>
 
-<body id="page-top" class="index" ng-app="betaclean" ng-controller="betaclean">
+<body id="page-top" class="index">
 <!-- Navigation -->
 <nav class="navbar navbar-default navbar-fixed-top navbar-shrink">
     <div class="container">
-        <!-- Brand and toggle get grouped for better mobile display -->
         <div class="navbar-header page-scroll">
-            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
-                <span class="sr-only">Navigation</span>
-                <span class="icon-bar"></span>
-                <span class="icon-bar"></span>
-                <span class="icon-bar"></span>
-            </button>
             <a class="navbar-brand" href="#page-top">Betaclean</a>
         </div>
 
-        <!-- Collect the nav links, forms, and other content for toggling -->
-        <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+        <div class="navbar-collapse">
             <ul class="nav navbar-nav navbar-right">
                 <li class="hidden">
                     <a href="#page-top"></a>
@@ -76,7 +61,6 @@
             <div class="col-lg-12">
                 <img class="img-responsive img-header" src="/img/betaclean.png" alt="">
                 <div class="intro-text">
-                    <!--<span class="name">Start Bootstrap</span>-->
                     <hr class="star-light">
                     <span class="skills">Bâtiment second-oeuvre - Rénovation - Multi-service</span>
                 </div>
@@ -84,18 +68,6 @@
         </div>
     </div>
 </header>
-
-<!-- Portfolio Grid Section -->
-<!--<section id="news">-->
-    <!--<div class="container">-->
-        <!--<div class="row text-justify">-->
-            <!--<div class="isa_warning font-large">-->
-                <!--<i class="fa fa-warning"></i>-->
-                <!--En congés annuels à partir du vendredi 23 Décembre 2016 au soir. Reprise le lundi 9 Janvier 2017.-->
-            <!--</div>-->
-        <!--</div>-->
-    <!--</div>-->
-<!--</section>-->
 
 <!-- Portfolio Grid Section -->
 <section id="activities">
@@ -106,13 +78,45 @@
                 <hr class="star-primary activities">
             </div>
         </div>
-        <div class="row row-items" ng-repeat="m in modals">
-            <div class="col-sm-4 portfolio-item {{ m.length == 2 && $index == 0 ? 'col-sm-offset-2' : '' }}" ng-repeat="modal in m">
-                <!--<a href="#{{ modal.name }}" class="portfolio-link" data-toggle="modal" title="{{ modal.title }}">-->
-                <h3 class="text-center text-uppercase col-xs-12 icon-title">{{ modal.title }}</h3>
-                <img ng-src="img/portfolio/{{ modal.icon }}.png" class="img-responsive tile-icon" alt="">
-                <!--</a>-->
-                <p class="text-center portfolio-item-text" ng-bind-html="modal.text | to_trusted"></p>
+        <div class="row row-items">
+            <div class="col-sm-4 portfolio-item">
+                <h3 class="text-center text-uppercase col-xs-12 icon-title">Plomberie</h3>
+                <img src="img/portfolio/tap.png" class="img-responsive tile-icon" alt="">
+                <p class="text-center portfolio-item-text">Recherche et réparation de fuite, installation de salle de bain, …</p>
+            </div>
+            <div class="col-sm-4 portfolio-item">
+                <h3 class="text-center text-uppercase col-xs-12 icon-title">Électricité</h3>
+                <img src="img/portfolio/outlet.png" class="img-responsive tile-icon" alt="">
+                <p class="text-center portfolio-item-text">Recherche et résolution de pannes, mise aux normes d’installations électriques, …</p>
+            </div>
+            <div class="col-sm-4 portfolio-item">
+                <h3 class="text-center text-uppercase col-xs-12 icon-title">Maçonnerie</h3>
+                <img src="img/portfolio/wall.png" class="img-responsive tile-icon" alt="">
+                <p class="text-center portfolio-item-text">Reprise de fissures, création d’une nouvelle cloison, …</p>
+            </div>
+        </div>
+        <div class="row row-items">
+            <div class="col-sm-4 col-sm-offset-2 portfolio-item">
+                <h3 class="text-center text-uppercase col-xs-12 icon-title">Menuiserie</h3>
+                <img src="img/portfolio/window.png" class="img-responsive tile-icon" alt="">
+                <p class="text-center portfolio-item-text">Remplacement et réparation de portes, portes d'entrée et fenêtres, …</p>
+            </div>
+            <div class="col-sm-4 portfolio-item">
+                <h3 class="text-center text-uppercase col-xs-12 icon-title">Déco intérieure</h3>
+                <img src="img/portfolio/brush.png" class="img-responsive tile-icon" alt="">
+                <p class="text-center portfolio-item-text">Carrelage au sol ou mural, peinture, tapisserie, …</p>
+            </div>
+        </div>
+        <div class="row row-items">
+            <div class="col-sm-4 col-sm-offset-2 portfolio-item">
+                <h3 class="text-center text-uppercase col-xs-12 icon-title">Extérieur</h3>
+                <img src="img/portfolio/shovel.png" class="img-responsive tile-icon" alt="">
+                <p class="text-center portfolio-item-text">Terrassement, pose de pavés, pose de grillage et de portail, …</p>
+            </div>
+            <div class="col-sm-4 portfolio-item">
+                <h3 class="text-center text-uppercase col-xs-12 icon-title">Nettoyage</h3>
+                <img src="img/portfolio/clean.png" class="img-responsive tile-icon" alt="">
+                <p class="text-center portfolio-item-text">Intervention suite à sinistre, débarrassage d’encombrants, …</p>
             </div>
         </div>
     </div>
@@ -217,51 +221,6 @@
         <i class="fa fa-chevron-up"></i>
     </a>
 </div>
-
-<!-- Portfolio Modals -->
-<!--<div ng-repeat="m in modals">
-<div class="portfolio-modal modal fade" ng-repeat="modal in m" id="{{ modal.name }}" tabindex="-1" role="dialog" aria-hidden="true">
-    <div class="modal-content">
-        <div class="close-modal" data-dismiss="modal">
-            <div class="lr">
-                <div class="rl">
-                </div>
-            </div>
-        </div>
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-8 col-lg-offset-2">
-                    <div class="modal-body">
-                      <h2>{{ modal.title }}</h2>
-                        <hr class="star-primary">
-                        <div style="background-color: {{ modal.color }}">
-                          <img ng-src="img/portfolio/{{ modal.icon }}.png" class="img-responsive img-centered" alt="">
-                        </div>
-                        <p>{{ modal.text }}</p>
-                        <button type="button" class="btn btn-default" data-dismiss="modal"><i class="fa fa-times"></i> Close</button>
-                    </div>
-                </div>
-              </div>
-          </div>
-      </div>
-  </div>
-</div>-->
-
-<!-- jQuery -->
-<script src="js/jquery.js"></script>
-
-<!-- Bootstrap Core JavaScript -->
-<script src="js/bootstrap.min.js"></script>
-
-<!-- Plugin JavaScript -->
-<script src="js/jquery.easing.min.js"></script>
-<script src="js/classie.js"></script>
-
-<!-- Custom Theme JavaScript -->
-<script src="js/freelancer.js"></script>
-
-<script src="js/angular.min.js"></script>
-<script src="js/modals.js"></script>
 
 </body>
 
